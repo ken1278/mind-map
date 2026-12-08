@@ -433,6 +433,10 @@ export const langList = [
   {
     value: 'vi',
     name: 'Tiếng Việt'
+  },
+  {
+    value: 'ja',
+    name: '日本語'
   }
 ]
 

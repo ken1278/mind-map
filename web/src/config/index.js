@@ -80,117 +80,151 @@ import {
   alignList as alignListVi,
   layoutGroupList as layoutGroupListVi
 } from './vi'
+import {
+  fontFamilyList as fontFamilyListJa,
+  borderDasharrayList as borderDasharrayListJa,
+  lineStyleList as lineStyleListJa,
+  rootLineKeepSameInCurveList as rootLineKeepSameInCurveListJa,
+  backgroundRepeatList as backgroundRepeatListJa,
+  backgroundPositionList as backgroundPositionListJa,
+  shortcutKeyList as shortcutKeyListJa,
+  shapeList as shapeListJa,
+  sidebarTriggerList as sidebarTriggerListJa,
+  backgroundSizeList as backgroundSizeListJa,
+  downTypeList as downTypeListJa,
+  numberTypeList as numberTypeListJa,
+  numberLevelList as numberLevelListJa,
+  linearGradientDirList as linearGradientDirListJa,
+  alignList as alignListJa,
+  layoutGroupList as layoutGroupListJa
+} from './ja'
 
 const fontFamilyList = {
   zh: fontFamilyListZh,
   en: fontFamilyListEn,
   zhtw: fontFamilyListZhtw,
-  vi: fontFamilyListVi
+  vi: fontFamilyListVi,
+  ja: fontFamilyListJa
 }
 
 const borderDasharrayList = {
   zh: borderDasharrayListZh,
   en: borderDasharrayListEn,
   zhtw: borderDasharrayListZhtw,
-  vi: borderDasharrayListVi
+  vi: borderDasharrayListVi,
+  ja: borderDasharrayListJa
 }
 
 const lineStyleList = {
   zh: lineStyleListZh,
   en: lineStyleListEn,
   zhtw: lineStyleListZhtw,
-  vi: lineStyleListVi
+  vi: lineStyleListVi,
+  ja: lineStyleListJa
 }
 
 const rootLineKeepSameInCurveList = {
   zh: rootLineKeepSameInCurveListZh,
   en: rootLineKeepSameInCurveListEn,
   zhtw: rootLineKeepSameInCurveListZhtw,
-  vi: rootLineKeepSameInCurveListVi
+  vi: rootLineKeepSameInCurveListVi,
+  ja: rootLineKeepSameInCurveListJa
 }
 
 const backgroundRepeatList = {
   zh: backgroundRepeatListZh,
   en: backgroundRepeatListEn,
   zhtw: backgroundRepeatListZhtw,
-  vi: backgroundRepeatListVi
+  vi: backgroundRepeatListVi,
+  ja: backgroundRepeatListJa
 }
 
 const backgroundPositionList = {
   zh: backgroundPositionListZh,
   en: backgroundPositionListEn,
   zhtw: backgroundPositionListZhtw,
-  vi: backgroundPositionListVi
+  vi: backgroundPositionListVi,
+  ja: backgroundPositionListJa
 }
 
 const backgroundSizeList = {
   zh: backgroundSizeListZh,
   en: backgroundSizeListEn,
   zhtw: backgroundSizeListZhtw,
-  vi: backgroundSizeListVi
+  vi: backgroundSizeListVi,
+  ja: backgroundSizeListJa
 }
 
 const shortcutKeyList = {
   zh: shortcutKeyListZh,
   en: shortcutKeyListEn,
   zhtw: shortcutKeyListZhtw,
-  vi: shortcutKeyListVi
+  vi: shortcutKeyListVi,
+  ja: shortcutKeyListJa
 }
 
 const shapeList = {
   zh: shapeListZh,
   en: shapeListEn,
   zhtw: shapeListZhtw,
-  vi: shapeListVi
+  vi: shapeListVi,
+  ja: shapeListJa
 }
 
 const sidebarTriggerList = {
   zh: sidebarTriggerListZh,
   en: sidebarTriggerListEn,
   zhtw: sidebarTriggerListZhtw,
-  vi: sidebarTriggerListVi
+  vi: sidebarTriggerListVi,
+  ja: sidebarTriggerListJa
 }
 
 const downTypeList = {
   zh: downTypeListZh,
   en: downTypeListEn,
   zhtw: downTypeListZhtw,
-  vi: downTypeListVi
+  vi: downTypeListVi,
+  ja: downTypeListJa
 }
 
 const numberTypeList = {
   zh: numberTypeListZh,
   en: numberTypeListEn,
   zhtw: numberTypeListZhtw,
-  vi: numberTypeListVi
+  vi: numberTypeListVi,
+  ja: numberTypeListJa
 }
 
 const numberLevelList = {
   zh: numberLevelListZh,
   en: numberLevelListEn,
   zhtw: numberLevelListZhtw,
-  vi: numberLevelListVi
+  vi: numberLevelListVi,
+  ja: numberLevelListJa
 }
 
 const linearGradientDirList = {
   zh: linearGradientDirListZh,
   en: linearGradientDirListEn,
   zhtw: linearGradientDirListZhtw,
-  vi: linearGradientDirListVi
+  vi: linearGradientDirListVi,
+  ja: linearGradientDirListJa
 }
 
 const alignList = {
   zh: alignListZh,
   en: alignListEn,
   zhtw: alignListZhtw,
-  vi: alignListVi
+  vi: alignListVi,
+  ja: alignListJa
 }
 
 const layoutGroupList = {
   zh: layoutGroupListZh,
   en: layoutGroupListEn,
   zhtw: layoutGroupListZhtw,
-  vi: layoutGroupListVi
+  vi: layoutGroupListVi,
+  ja: layoutGroupListJa
 }
 
 export {

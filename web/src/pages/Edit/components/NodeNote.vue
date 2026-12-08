@@ -9,7 +9,7 @@
     <!-- <el-input
       type="textarea"
       :autosize="{ minRows: 3, maxRows: 5 }"
-      placeholder="请输入内容"
+      placeholder="内容を入力"
       v-model="note"
     >
     </el-input> -->

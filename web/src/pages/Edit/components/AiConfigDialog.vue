@@ -27,8 +27,8 @@
         <!-- <el-form-item label="接口" prop="api">
           <el-input v-model="ruleForm.api"></el-input>
         </el-form-item>
-        <el-form-item label="请求方式" prop="method">
-          <el-select v-model="ruleForm.method" placeholder="请选择">
+        <el-form-item label="リクエスト方式" prop="method">
+          <el-select v-model="ruleForm.method" placeholder="選択してください">
             <el-option key="POST" label="POST" value="POST"></el-option>
             <el-option key="GET" label="GET" value="GET"></el-option>
           </el-select>

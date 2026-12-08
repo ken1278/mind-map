@@ -1,0 +1,88 @@
+// 自分用: ライブラリやテーマ側に中国語で埋め込まれている名前の日本語訳
+// 日本語表示のときだけ使う（キーが見つからなければ元の名前のまま）
+
+// テーマ名（キーはテーマの value）
+export const themeNameJa = {
+  default: '標準',
+  classic: 'クラシック',
+  blackHumour: 'ブラックユーモア',
+  lateNightOffice: '深夜のオフィス',
+  blackGold: 'ブラックゴールド',
+  orangeJuice: 'オレンジジュース',
+  neonLamp: 'ネオン',
+  darkNightLceBlade: '夜の氷刃',
+  dark: 'ダーク',
+  dark2: 'ダーク2',
+  dark3: 'ダーク3',
+  dark4: 'ダーク4',
+  dark5: 'ダーク5',
+  dark6: 'ダーク6',
+  dark7: 'ダーク7',
+  skyGreen: '晴れた空の緑',
+  classicGreen: 'クラシックグリーン',
+  classicBlue: 'クラシックブルー',
+  blueSky: 'スカイブルー',
+  brainImpairedPink: 'ビビッドピンク',
+  earthYellow: 'アースイエロー',
+  freshGreen: 'フレッシュグリーン',
+  freshRed: 'フレッシュレッド',
+  romanticPurple: 'ロマンチックパープル',
+  pinkGrape: 'ピンクグレープ',
+  mint: 'ミント',
+  gold: 'ゴールド',
+  vitalityOrange: 'ビタミンオレンジ',
+  greenLeaf: 'グリーンリーフ',
+  minions: 'イエロー＆ブルー',
+  simpleBlack: 'シンプルブラック',
+  courseGreen: 'コースグリーン',
+  coffee: 'コーヒー',
+  redSpirit: 'レッド',
+  avocado: 'アボカド',
+  autumn: '秋',
+  oreo: 'クッキー＆クリーム',
+  shallowSea: '浅い海',
+  lemonBubbles: 'レモンバブル',
+  rose: 'ローズ',
+  seaBlueLine: 'シーブルーライン',
+  morandi: 'くすみカラー',
+  cactus: 'サボテン',
+  classic2: 'クラシック2',
+  classic3: 'クラシック3',
+  classic4: 'クラシック4',
+  classic5: 'クラシック5',
+  classic6: 'クラシック6',
+  classic7: 'クラシック7',
+  classic8: 'クラシック8',
+  classic9: 'クラシック9',
+  classic10: 'クラシック10',
+  classic11: 'クラシック11',
+  classic12: 'クラシック12',
+  classic13: 'クラシック13',
+  classic14: 'クラシック14',
+  classic15: 'クラシック15'
+}
+
+// アイコン・ステッカーのグループ名（キーは元の中国語名）
+export const groupNameJa = {
+  优先级图标: '優先度',
+  进度图标: '進み具合',
+  表情图标: '表情',
+  标记图标: 'マーク',
+  多彩标记图标: 'カラーマーク',
+  星期: '曜日',
+  头像: '人物',
+  五角星: '星',
+  旗帜: '旗',
+  天气: '天気',
+  商务: 'ビジネス',
+  教育: '教育',
+  节日: '行事',
+  食物: '食べ物',
+  医疗: '医療',
+  工具: '道具',
+  旅行: '旅行'
+}
+
+export const toJa = (map, key, fallback) => {
+  return (map && map[key]) || fallback
+}

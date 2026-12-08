@@ -244,7 +244,6 @@ export default {
     this.$bus.$on('localStorageExceeded', this.onLocalStorageExceeded)
     window.addEventListener('resize', this.handleResize)
     this.$bus.$on('showDownloadTip', this.showDownloadTip)
-    this.webTip()
   },
   beforeDestroy() {
     this.$bus.$off('execCommand', this.execCommand)
@@ -379,6 +378,12 @@ export default {
         customHandleClipboardText: handleClipboardText,
         defaultNodeImage: require('../../../assets/img/图片加载失败.svg'),
         initRootNodePosition: ['center', 'center'],
+        // 自分用: 新しく追加するノードなどの既定の文字を日本語に
+        defaultInsertSecondLevelNodeText: 'メイントピック',
+        defaultInsertBelowSecondLevelNodeText: 'サブトピック',
+        defaultGeneralizationText: 'まとめ',
+        defaultAssociativeLineText: '関連',
+        defaultOuterFrameText: '囲み',
         handleIsSplitByWrapOnPasteCreateNewNode: () => {
           return this.$confirm(
             this.$t('edit.splitByWrap'),

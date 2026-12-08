@@ -61,7 +61,7 @@
             </div>
             <div class="contentRow">
               <div class="contentName">{{ $t('export.options') }}</div>
-              <div class="contentValue info" v-if="noOptions">无</div>
+              <div class="contentValue info" v-if="noOptions">なし</div>
               <div class="contentValue" v-else>
                 <div
                   class="valueItem"

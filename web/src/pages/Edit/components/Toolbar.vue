@@ -116,14 +116,14 @@
                     size="mini"
                     v-if="data.enableEdit"
                     @click="editLocalFile(data)"
-                    >编辑</el-button
+                    >編集</el-button
                   >
                   <el-button
                     type="text"
                     size="mini"
                     v-else
                     @click="importLocalFile(data)"
-                    >导入</el-button
+                    >読み込み</el-button
                   >
                 </div>
               </span>
@@ -305,7 +305,7 @@ export default {
 
     onUnload(e) {
       if (this.waitingWriteToLocalFile) {
-        const msg = '存在未保存的数据'
+        const msg = '保存していないデータがあります'
         e.returnValue = msg
         return msg
       }

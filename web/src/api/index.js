@@ -1,4 +1,27 @@
-import exampleData from 'simple-mind-map/example/exampleData'
+// 自分用: 初期データを日本語のシンプルなマップにする
+const exampleData = {
+  root: {
+    data: { text: '中心テーマ' },
+    children: [
+      { data: { text: 'メイントピック 1' }, children: [{ data: { text: 'サブトピック' }, children: [] }] },
+      { data: { text: 'メイントピック 2' }, children: [{ data: { text: 'サブトピック' }, children: [] }] },
+      { data: { text: 'メイントピック 3' }, children: [] }
+    ]
+  },
+  theme: {
+    template: 'classic4',
+    config: {
+      root: { fontFamily: "'Yu Gothic UI', 'Yu Gothic', Meiryo, sans-serif" },
+      second: { fontFamily: "'Yu Gothic UI', 'Yu Gothic', Meiryo, sans-serif" },
+      node: { fontFamily: "'Yu Gothic UI', 'Yu Gothic', Meiryo, sans-serif" },
+      generalization: { fontFamily: "'Yu Gothic UI', 'Yu Gothic', Meiryo, sans-serif" },
+      associativeLineTextFontFamily: "'Yu Gothic UI', 'Yu Gothic', Meiryo, sans-serif"
+    }
+  },
+  layout: 'logicalStructure',
+  config: {},
+  view: null
+}
 import { simpleDeepClone } from 'simple-mind-map/src/utils/index'
 import Vue from 'vue'
 import vuexStore from '@/store'
@@ -105,14 +128,27 @@ export const storeLang = lang => {
 // 获取存储的语言
 export const getLang = () => {
   if (window.takeOverApp) {
-    return window.takeOverAppMethods.getLanguage() || 'zh'
+    return window.takeOverAppMethods.getLanguage() || 'ja'
+  }
+  // 自分用: 初回だけ日本語に切り替える（以前の保存値が中国語でも上書き）
+  if (!localStorage.getItem('SIMPLE_MIND_MAP_JA_INIT')) {
+    localStorage.setItem('SIMPLE_MIND_MAP_JA_INIT', '1')
+    // 中国語のサンプルのままなら日本語の初期データに置き換える
+    try {
+      const saved = JSON.parse(localStorage.getItem(SIMPLE_MIND_MAP_DATA))
+      if (saved && saved.root && saved.root.data.text === '根节点') {
+        localStorage.removeItem(SIMPLE_MIND_MAP_DATA)
+      }
+    } catch (e) {}
+    storeLang('ja')
+    return 'ja'
   }
   let lang = localStorage.getItem(SIMPLE_MIND_MAP_LANG)
   if (lang) {
     return lang
   }
-  storeLang('zh')
-  return 'zh'
+  storeLang('ja')
+  return 'ja'
 }
 
 // 存储本地配置

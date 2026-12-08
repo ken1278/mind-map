@@ -15,7 +15,7 @@
         <!-- 图标 -->
         <div class="iconBox" v-if="activeName === 'icon'">
           <div class="item" v-for="item in nodeIconList" :key="item.name">
-            <div class="title">{{ item.name }}</div>
+            <div class="title">{{ groupName(item.name) }}</div>
             <div class="list">
               <div
                 class="icon"
@@ -33,7 +33,7 @@
         <!-- 贴纸 -->
         <div class="imageBox" v-if="activeName === 'image'">
           <div class="item" v-for="item in nodeImageList" :key="item.name">
-            <div class="title">{{ item.name }}</div>
+            <div class="title">{{ groupName(item.name) }}</div>
             <div class="list">
               <div
                 class="icon"
@@ -61,6 +61,7 @@ import { nodeIconList } from 'simple-mind-map/src/svg/icons'
 import { mergerIconList } from 'simple-mind-map/src/utils/index'
 import icon from '@/config/icon'
 import image from '@/config/image'
+import { groupNameJa, toJa } from '@/config/jaNames'
 
 export default {
   components: {
@@ -100,6 +101,10 @@ export default {
     this.$bus.$off('showNodeIcon', this.handleShowNodeIcon)
   },
   methods: {
+    groupName(name) {
+      return this.$i18n.locale === 'ja' ? toJa(groupNameJa, name, name) : name
+    },
+
     handleNodeActive(...args) {
       this.activeNodes = [...args[1]]
       if (this.activeNodes.length > 0) {

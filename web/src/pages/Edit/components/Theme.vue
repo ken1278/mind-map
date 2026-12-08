@@ -20,7 +20,7 @@
           <div class="imgBox">
             <img :src="item.img || themeImgMap[item.value]" alt="" />
           </div>
-          <div class="name">{{ item.name }}</div>
+          <div class="name">{{ dispName(item) }}</div>
         </div>
       </div>
     </div>
@@ -33,6 +33,7 @@ import { storeData } from '@/api'
 import { mapState, mapMutations } from 'vuex'
 import themeImgMap from 'simple-mind-map-plugin-themes/themeImgMap'
 import themeList from 'simple-mind-map-plugin-themes/themeList'
+import { themeNameJa, toJa } from '@/config/jaNames'
 
 // 主题
 export default {
@@ -100,6 +101,12 @@ export default {
     this.mindMap.off('view_theme_change', this.handleViewThemeChange)
   },
   methods: {
+    dispName(item) {
+      return this.$i18n.locale === 'ja'
+        ? toJa(themeNameJa, item.value, item.name)
+        : item.name
+    },
+
     ...mapMutations(['setLocalConfig']),
 
     handleViewThemeChange() {
