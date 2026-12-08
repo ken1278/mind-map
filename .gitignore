@@ -6,3 +6,6 @@ simple-mind-map/types
 utools/dist
 desktop/node/
 web/node_modules.tar
+edit-mode.log
+devserver.log
+electron.log
