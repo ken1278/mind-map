@@ -15,5 +15,5 @@ echo [%time%] starting dev server>> edit-mode.log
 start "mindmap-dev-server" /min /d "%~dp0web" cmd /c "node node_modules\@vue\cli-service\bin\vue-cli-service.js serve > ..\devserver.log 2>&1"
 set MINDMAP_DEV=1
 echo [%time%] starting app>> edit-mode.log
-start "" "%~dp0desktop\node_modules\electron\dist\electron.exe" "%~dp0desktop" --enable-logging=file --log-file="%~dp0electron.log"
+start "" "%~dp0desktop\node_modules\electron\dist\electron.exe" "%~dp0desktop"
 echo [%time%] launched>> edit-mode.log
