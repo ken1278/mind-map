@@ -12,7 +12,7 @@ if exist "web\node_modules.tar" if not exist "web\node_modules\.unpacked" (
 set "PATH=%~dp0desktop\node;%PATH%"
 set NODE_OPTIONS=--openssl-legacy-provider
 echo [%time%] starting dev server>> edit-mode.log
-start "mindmap-dev-server" /min /d "%~dp0web" cmd /c "node node_modules\@vue\cli-service\bin\vue-cli-service.js serve > ..\devserver.log 2>&1"
+netstat -ano | findstr ":8080 " | findstr LISTENING >nul || start "mindmap-dev-server" /min /d "%~dp0web" cmd /c "node node_modules\@vue\cli-service\bin\vue-cli-service.js serve > ..\devserver.log 2>&1"
 set NODE_OPTIONS=
 set MINDMAP_DEV=1
 echo [%time%] starting app>> edit-mode.log
