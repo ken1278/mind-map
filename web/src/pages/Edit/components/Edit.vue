@@ -14,6 +14,7 @@
     <Count :mindMap="mindMap" v-if="!isZenMode"></Count>
     <Navigator v-if="mindMap" :mindMap="mindMap"></Navigator>
     <NavigatorToolbar :mindMap="mindMap" v-if="!isZenMode"></NavigatorToolbar>
+    <GanttPanel v-if="mindMap" :mindMap="mindMap"></GanttPanel>
     <OutlineSidebar :mindMap="mindMap"></OutlineSidebar>
     <Style v-if="mindMap && !isZenMode" :mindMap="mindMap"></Style>
     <BaseStyle
@@ -97,6 +98,7 @@ import Theme from './Theme.vue'
 import Structure from './Structure.vue'
 import Count from './Count.vue'
 import NavigatorToolbar from './NavigatorToolbar.vue'
+import GanttPanel from './GanttPanel.vue'
 import ShortcutKey from './ShortcutKey.vue'
 import Contextmenu from './Contextmenu.vue'
 import RichTextToolbar from './RichTextToolbar.vue'
@@ -165,6 +167,7 @@ export default {
     Structure,
     Count,
     NavigatorToolbar,
+    GanttPanel,
     ShortcutKey,
     Contextmenu,
     RichTextToolbar,

@@ -1,6 +1,11 @@
 <template>
   <div class="navigatorContainer customScrollbar" :class="{ isDark: isDark }">
     <div class="item">
+      <el-tooltip effect="dark" content="ガントチャートを開く／閉じる" placement="top">
+        <div class="ganttBtn" @click="$bus.$emit('toggleGantt')">ガント</div>
+      </el-tooltip>
+    </div>
+    <div class="item">
       <el-select
         v-model="lang"
         size="small"
@@ -305,5 +310,16 @@ export default {
     overflow-y: hidden;
     height: 60px;
   }
+}
+
+.ganttBtn {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: bold;
+  color: #fff;
+  background: #409eff;
+  border-radius: 4px;
+  padding: 3px 10px;
+  user-select: none;
 }
 </style>

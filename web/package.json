@@ -17,6 +17,7 @@
     "codemirror": "^5.65.16",
     "core-js": "^3.6.5",
     "element-ui": "^2.15.1",
+    "frappe-gantt": "^1.2.2",
     "highlight.js": "^10.7.3",
     "katex": "^0.16.9",
     "simple-mind-map": "^0.14.0-fix.3",
